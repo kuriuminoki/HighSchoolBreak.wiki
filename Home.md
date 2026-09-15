@@ -1,7 +1,10 @@
 Welcome to the HighSchoolBreak wiki!
 
-<img width="1100" height="550" alt="スクリーンショット 2026-08-16 215601" src="https://github.com/user-attachments/assets/7b19d011-52f1-457a-acd5-58702daa3610" />
 
-<img width="1100" height="550" alt="スクリーンショット 2026-08-16 215617" src="https://github.com/user-attachments/assets/d57e9678-4b25-4bd2-8dc1-22199861c282" />
+<img width="1100" height="550" alt="スクリーンショット 2026-09-15 181511" src="https://github.com/user-attachments/assets/fa22b6e9-95b4-4e99-843e-2e3a3d6c0f6c" />
 
-<img width="1100" height="550" alt="スクリーンショット 2026-08-16 215643" src="https://github.com/user-attachments/assets/20ec75bb-af96-4e1f-a337-eefda51a7a45" />
+<img width="1100" height="550" alt="スクリーンショット 2026-09-15 181602" src="https://github.com/user-attachments/assets/02ccd481-fbf4-4dce-8fff-d93f9e90ccea" />
+
+<img width="1100" height="550" alt="スクリーンショット 2026-09-15 181632" src="https://github.com/user-attachments/assets/18fcb684-22df-46fe-95fb-1d0099c83acd" />
+
+<img width="1100" height="550" alt="スクリーンショット 2026-09-15 181646" src="https://github.com/user-attachments/assets/0b3c1274-0542-4b56-8370-41fe97c0b117" />
